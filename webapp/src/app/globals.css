@@ -1,0 +1,70 @@
+:root {
+  --bg-base: #06050d;
+  --bg-surface: rgba(18, 20, 35, 0.85);
+  --bg-panel: #13142a;
+  --bg-panel-hover: #1b1d3d;
+  --border: rgba(148, 163, 255, 0.18);
+  --border-strong: rgba(148, 163, 255, 0.35);
+  --text-primary: #f4f5ff;
+  --text-secondary: #c5c8ff;
+  --text-tertiary: #8b90b2;
+  --accent: #7367ff;
+  --accent-strong: #938aff;
+  --danger: #ff6b6b;
+  --success: #4ade80;
+  --shadow-lg: 0 30px 70px rgba(6, 5, 13, 0.65);
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --transition: 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: radial-gradient(circle at top left, rgba(132, 118, 255, 0.18), transparent 40%), radial-gradient(circle at bottom right, rgba(46, 191, 255, 0.2), transparent 32%), var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 24px;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+input,
+textarea,
+select,
+button {
+  background: transparent;
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 255, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 255, 0.75);
+}
